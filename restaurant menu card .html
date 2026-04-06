@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>alif cafe </title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            scroll-behavior: smooth;
+            background-color: #f4f4f4;
+        }
+
+        /* Navbar */
+        nav {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        header {
+            background: url('https://picsum.photos/1200/400') no-repeat center;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            background: #ff9800;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .menu-section {
+            margin-bottom: 40px;
+        }
+
+        .menu-section h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            background: white;
+            margin: 10px 0;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .menu-item:hover {
+            background: #ffe0b2;
+        }
+
+        .price {
+            color: #ff5722;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Home Section -->
+<header id="home">
+    <h1>Delicious Bites</h1>
+    <p>Experience the taste of perfection</p>
+    <a href="#menu" class="btn">View Menu</a>
+</header>
+
+<div class="container">
+
+    <!-- Menu Section -->
+    <section id="menu">
+
+        <div class="menu-section">
+            <h2>Starters</h2>
+
+            <div class="menu-item">
+                <span>Veg Spring Rolls</span>
+                <span class="price">₹120</span>
+            </div>
+
+            <div class="menu-item">
+                <span>Chicken Wings</span>
+                <span class="price">₹180</span>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h2>Main Course</h2>
+
+            <div class="menu-item">
+                <span>Paneer Butter Masala</span>
+                <span class="price">₹220</span>
+            </div>
+
+            <div class="menu-item">
+                <span>Chicken Biryani</span>
+                <span class="price">₹250</span>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h2>Desserts</h2>
+
+            <div class="menu-item">
+                <span>Gulab Jamun</span>
+                <span class="price">₹80</span>
+            </div>
+
+            <div class="menu-item">
+                <span>Ice Cream</span>
+                <span class="price">₹90</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Delicious Bites is a student mohamed bazeer nowfal .K project restaurant website. 
+            We serve fresh and tasty food with love and quality ingredients.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: deliciousbites@email.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Delicious Bites | Designed by Student</p>
+</footer>
+
+</body>
+</html>
